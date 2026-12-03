@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
+  <title id="t">Nelson Curihual · Ingeniero de Software</title>
+  <desc id="d">Banner con el nombre, el cargo y las tecnologías principales: Laravel, Vue 3 y TypeScript.</desc>
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.55" stop-color="#1e1b4b"/>
+      <stop offset="1" stop-color="#0c4a6e"/>
+    </linearGradient>
+    <linearGradient id="acento" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="brillo1" cx="0.85" cy="0.1" r="0.6">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="brillo2" cx="0.1" cy="1" r="0.6">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="20" fill="url(#fondo)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#brillo1)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#brillo2)"/>
+
+  <!-- Cuadricula sutil -->
+  <g stroke="#ffffff" stroke-opacity="0.05">
+    <path d="M0 80H1200M0 160H1200M0 240H1200"/>
+    <path d="M200 0V320M400 0V320M600 0V320M800 0V320M1000 0V320"/>
+  </g>
+
+  <!-- Simbolo de codigo -->
+  <g transform="translate(930 70)" fill="none" stroke="url(#acento)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M70 30 L10 90 L70 150"/>
+    <path d="M150 30 L210 90 L150 150"/>
+    <path d="M122 14 L98 166" stroke-opacity="0.85"/>
+  </g>
+
+  <!-- Texto -->
+  <text x="70" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="4" fill="#22d3ee">HOLA, SOY</text>
+  <text x="70" y="188" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="#ffffff">Nelson Curihual</text>
+  <text x="70" y="232" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#cbd5e1">Ingeniero de Software · Salud Digital y Sector Público</text>
+
+  <!-- Etiquetas -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#e2e8f0">
+    <rect x="70" y="256" width="112" height="34" rx="17" fill="#ffffff" fill-opacity="0.10" stroke="#ffffff" stroke-opacity="0.22"/>
+    <text x="126" y="279" text-anchor="middle">Laravel</text>
+    <rect x="196" y="256" width="112" height="34" rx="17" fill="#ffffff" fill-opacity="0.10" stroke="#ffffff" stroke-opacity="0.22"/>
+    <text x="252" y="279" text-anchor="middle">Vue 3</text>
+    <rect x="322" y="256" width="140" height="34" rx="17" fill="#ffffff" fill-opacity="0.10" stroke="#ffffff" stroke-opacity="0.22"/>
+    <text x="392" y="279" text-anchor="middle">TypeScript</text>
+    <rect x="476" y="256" width="112" height="34" rx="17" fill="#ffffff" fill-opacity="0.10" stroke="#ffffff" stroke-opacity="0.22"/>
+    <text x="532" y="279" text-anchor="middle">Oracle</text>
+  </g>
+
+  <!-- Linea de acento inferior -->
+  <rect x="0" y="312" width="1200" height="8" fill="url(#acento)"/>
+</svg>

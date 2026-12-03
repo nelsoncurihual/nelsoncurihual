@@ -1,25 +1,27 @@
-# Hola, soy Nelson Curihual 👋
+<div align="center">
+  <img src="assets/hero.svg" alt="Nelson Curihual · Ingeniero de Software" width="100%">
+</div>
 
-### Ingeniero Civil Informático | HealthTech & Sector Público
+## Hola, soy Nelson 👋
 
-Soy un desarrollador con sólida experiencia en proyectos de **modernización y transformación digital** en el sector público, con un foco especial en sistemas de salud.
+Ingeniero Civil Informático (Universidad de La Frontera) y desarrollador de software en el **Servicio de Salud Araucanía Sur** desde 2023. Transformo sistemas heredados en soluciones modernas y mantenibles para la salud pública.
 
-> 🚀 **Mi enfoque:**
-> He trabajado junto a equipos multidisciplinarios para traducir necesidades complejas en soluciones prácticas. Me motiva mantener siempre un estándar alto de **calidad, escalabilidad e impacto real** en los usuarios finales.
+### Lo que hago
 
-A lo largo de mi carrera en el **Servicio de Salud Araucanía Sur**, me ha tocado enfrentar desafíos técnicos y organizacionales, aplicando buenas prácticas de desarrollo (Clean Architecture, HL7) y aprendiendo constantemente. Busco proyectos que generen valor y dejen huella.
+- 🔄 **Migraciones** de sistemas monolíticos PHP 5.6 a Laravel (API REST) + Vue 3
+- 🔌 **Interoperabilidad:** APIs para recibir y emitir derivaciones con sistemas clínicos externos
+- 🏗️ **Arquitectura limpia:** DTOs, Services, Form Requests, API Resources y transacciones
+- 🔐 **Seguridad sin fricción:** verificación Proof-of-Work (ALTCHA) en lugar de reCAPTCHA
+- 📚 **Estándares de equipo:** guías de arquitectura y contexto técnico para herramientas de IA
 
----
+### Stack
 
-### 🛠 Stack Tecnológico
+| | |
+|---|---|
+| **Backend** | PHP 8, Laravel, CodeIgniter, REST, Oracle, MySQL |
+| **Frontend** | Vue 3 (Composition API), TypeScript, Pinia, TanStack Query, PrimeVue, Tailwind |
+| **Herramientas** | Git / GitFlow, Docker, Bruno, Postman, Figma, GitHub, GitLab |
 
-* **Frontend Moderno:** Vue 3 (Composition API), PrimeVue, Tailwind CSS, Pinia.
-* **Backend & API:** Laravel, PHP, Python, RESTful Services.
-* **Salud Digital:** Interoperabilidad HL7, Procesos Clínicos (Admisión, Triage, Atención).
-* **Infraestructura:** Docker, GitFlow, Linux.
-* **Bases de Datos:** MySQL, Oracle.
+### Conectemos
 
----
-
-### 📬 Conectemos
 [LinkedIn](https://www.linkedin.com/in/nelsoncurihual/)
